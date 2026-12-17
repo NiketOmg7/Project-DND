@@ -96,5 +96,3 @@ erDiagram
         int modifier
         varchar outcome
     }
-2. Создать БД `dnd_game` в PostgreSQL и выполнить `init_db.sql`.
-3. В файле `game.py` указать свой пароль от PostgreSQL и запустить: `python game.py`
